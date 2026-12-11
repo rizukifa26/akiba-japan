@@ -229,7 +229,7 @@ export const translations = {
           title: "神田ふれあい通り商店会による秋祭り",
           date: "2026年10月8日",
           location: "神田ふれあい通り周辺",
-          cover: "/akibajapanibento/IMG_3499.jpeg",
+          cover: "/akibajapanibento/IMG_4434.jpeg",
           summary: "10月8日、神田ふれあい通り周辺で秋祭りが開催されました。",
           body: ["2026年10月8日、神田ふれあい通り周辺で秋祭りが開催されました。"],
         },

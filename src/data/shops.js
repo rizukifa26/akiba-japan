@@ -41,10 +41,10 @@ export const shops = [
   },
   {
     id: "akiba-londobell kaijyu",
-    name: "特撮怪獣怪人バーロンドベル",
+    name: "昭和カルチャーバー　ロンドベル",
     category: "bar",
     categoryLabel: "バー",
-    description: "3月より特撮怪獣怪人カラオケバーとしてリニューアルオープン‼️新しいロンドベルをお楽しみください！怪獣怪人ブースorヒーローブースに分かれて楽しめます秋葉原の新スポット本物の怪獣がお出迎え！朝まで営業",
+    description: "3月より昭和カルチャーバーとしてリニューアルオープン‼️新しいロンドベルをお楽しみください！朝まで営業",
     address: "東京都千代田区神田須田町2‐17‐14 山梅ビルB1",
     phone: "03-6206-0959",
     website: "https://londobellakb.wixsite.com/londobell",
@@ -54,9 +54,9 @@ export const shops = [
     lat: 35.696258567693526,
     lng: 139.77359960866858,
     images: [
-      "/londobell-kaijyu/londobellkaijyu1.jpg",
+      "/londobell-kaijyu/londobellkaijyu1.jpeg",
       "/londobell-kaijyu/londobellkaijyu2.jpg",
-      "/londobell-kaijyu/londobellkaijyu3.jpg",
+      "/londobell-kaijyu/londobellkaijyu3.jpeg",
     ],
   },
   {
