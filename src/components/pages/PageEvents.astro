@@ -81,6 +81,21 @@ const statusLabel = e.statusLabels;
           <div class="space-y-4 text-white/70 leading-[1.9] text-[15px]">
             {featured.body.map((para) => <p>{para}</p>)}
           </div>
+
+          {"gallery" in featured && featured.gallery.length > 0 && (
+            <div class="mt-8 grid grid-cols-2 md:grid-cols-3 gap-3">
+              {featured.gallery.map((src, i) => (
+                <a href={src} target="_blank" rel="noopener" class="block rounded-lg overflow-hidden border border-white/10 hover:border-white/30 transition-colors">
+                  <img
+                    src={src}
+                    alt={`${featured.title} ${i + 1}`}
+                    loading="lazy"
+                    class="w-full aspect-[4/3] object-cover"
+                  />
+                </a>
+              ))}
+            </div>
+          )}
         </div>
       </article>
     )}
